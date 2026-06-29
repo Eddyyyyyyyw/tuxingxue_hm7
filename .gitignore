@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.taichi_cache/
+.pytest_cache/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+imgui.ini
+*.mp4
+/exp77.gif
