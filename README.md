@@ -123,7 +123,6 @@ python cloth_sim_taichi.py
 
 ### 6.1 动态演示 GIF
 
-下面的 GIF 已经放在仓库内的 `assets/exp77.gif`，README 使用相对路径引用。提交到 GitHub 后，只要同时提交 `assets/exp77.gif`，页面会直接显示并播放，不需要下载文件。
 
 ![Taichi 质点-弹簧布料仿真效果](assets/exp77.gif)
 
